@@ -1,0 +1,87 @@
+{
+  "id": "54e4da86-718e-4815-8843-fc05d4094616",
+  "schema": "dbo",
+  "name": "Countries",
+  "comment": null,
+  "columns": [
+    {
+      "id": "96d59023-0bb1-480e-a5bc-3f3fec40852e",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "ade0fbcb-d2f3-4b32-83eb-4672769bd23a",
+      "ordinalPosition": 2,
+      "name": "Code",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 2,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6b64126a-8588-4bf5-b896-d4bdbf99c8a0",
+      "ordinalPosition": 3,
+      "name": "Name",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 100,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "8b2a32c8-ec69-4f30-af57-2e91e3bddd06",
+      "ordinalPosition": 4,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "31b961c8-948d-4427-a70f-2853f0ecc36e",
+      "name": "UQ__Countrie__A25C5AA75508F408",
+      "columnsCsv": "Code",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "ade0fbcb-d2f3-4b32-83eb-4672769bd23a",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

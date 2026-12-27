@@ -1,0 +1,49 @@
+{
+  "name": "SchemaOpsRunnerTest",
+  "properties": [
+    {
+      "id": "1b0001e4-f58f-4c5b-8604-13c7f9deb430",
+      "instanceScope": "SQL",
+      "key": "AutoClose",
+      "value": "False"
+    },
+    {
+      "id": "73c151a5-e691-46eb-ad02-25229921292b",
+      "instanceScope": "SQL",
+      "key": "AutoShrink",
+      "value": "False"
+    },
+    {
+      "id": "fd5b049d-e063-45a5-a897-d7cd0c4f833a",
+      "instanceScope": "SQL",
+      "key": "Collation",
+      "value": "SQL_Latin1_General_CP1_CI_AS"
+    },
+    {
+      "id": "16ba781b-00c0-4668-a41a-ea3c7ef50410",
+      "instanceScope": "SQL",
+      "key": "CompatibilityLevel",
+      "value": "170"
+    },
+    {
+      "id": "a3010113-6ad5-40ec-9aa5-c796024cd750",
+      "instanceScope": "SQL",
+      "key": "ReadCommittedSnapshot",
+      "value": "False"
+    },
+    {
+      "id": "aaa3c417-3857-43bd-a7a9-e2e287b9a903",
+      "instanceScope": "SQL",
+      "key": "RecoveryModel",
+      "value": "FULL"
+    },
+    {
+      "id": "7311aad5-f3d1-4848-9558-bedb091ec9fe",
+      "instanceScope": "SQL",
+      "key": "SnapshotIsolation",
+      "value": "0"
+    }
+  ],
+  "sequences": [],
+  "changeTracking": []
+}

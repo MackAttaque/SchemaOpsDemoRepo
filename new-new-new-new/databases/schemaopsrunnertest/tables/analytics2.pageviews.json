@@ -1,0 +1,117 @@
+{
+  "id": "2a2b05ee-588d-44c4-9801-c6fa279b84c2",
+  "schema": "analytics2",
+  "name": "PageViews",
+  "comment": null,
+  "columns": [
+    {
+      "id": "67e59b20-af07-4fcc-adf8-2e2eae07cdc5",
+      "ordinalPosition": 1,
+      "name": "ViewedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    },
+    {
+      "id": "d97d5aa1-e83b-483e-8842-72d755844eca",
+      "ordinalPosition": 2,
+      "name": "Id",
+      "columnTypeId": "33333333-3333-3333-3333-333333333333",
+      "nativeType": "bigint",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "4239fa85-93cd-45de-a745-d222cfb86f12",
+      "ordinalPosition": 3,
+      "name": "PageUrl",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 2048,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "15e68b77-7cf4-4496-abf0-6206a341657a",
+      "ordinalPosition": 4,
+      "name": "Referrer",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 2048,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "c64fd92f-a9e1-4ec4-9e37-375bd7a48710",
+      "ordinalPosition": 5,
+      "name": "SessionId",
+      "columnTypeId": "77777777-7777-7777-7777-777777777777",
+      "nativeType": "uniqueidentifier",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "748063f7-38c5-4ce2-b86a-36d8d14d4bca",
+      "ordinalPosition": 6,
+      "name": "UserAgent",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 512,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "9dc62076-09ad-468b-937c-6b483ce10b65",
+      "name": "IX_PageViews_Session",
+      "columnsCsv": "SessionId",
+      "isUnique": false,
+      "columns": [
+        {
+          "columnId": "c64fd92f-a9e1-4ec4-9e37-375bd7a48710",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

@@ -1,0 +1,176 @@
+{
+  "id": "3044f714-db16-4ade-886c-ab2e0c5e2050",
+  "schema": "sales",
+  "name": "Customers",
+  "comment": null,
+  "columns": [
+    {
+      "id": "510a0cbe-38a4-401c-9fe8-fea9aed98e9a",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "77777777-7777-7777-7777-777777777777",
+      "nativeType": "uniqueidentifier",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": "(newsequentialid())",
+      "comment": null
+    },
+    {
+      "id": "da182386-b9d5-4d31-b515-21a85ee29cc8",
+      "ordinalPosition": 2,
+      "name": "FirstName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 100,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "8903520e-4929-47a7-8251-d1ac0a3a7791",
+      "ordinalPosition": 3,
+      "name": "LastName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 100,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "ad4657cc-c6ea-4290-b37c-15c2b1d1f0f5",
+      "ordinalPosition": 4,
+      "name": "Email",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 256,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6b82418b-2fdf-4312-8812-ad1f2a0fe95c",
+      "ordinalPosition": 5,
+      "name": "Phone",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 30,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "11046379-63c2-4da4-8167-29af09087fcc",
+      "ordinalPosition": 6,
+      "name": "CountryId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6cef0626-7ec4-4db0-8b8a-687664428ed8",
+      "ordinalPosition": 7,
+      "name": "LoyaltyTier",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 20,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "('Bronze')",
+      "comment": null
+    },
+    {
+      "id": "2eecbece-4768-4b54-8729-b4d94a2e662c",
+      "ordinalPosition": 8,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    },
+    {
+      "id": "7b05e6d4-f180-463f-8c5d-eeed00c29aad",
+      "ordinalPosition": 9,
+      "name": "UpdatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "c63db23c-bd38-4ba3-be83-8e8ea3ef350e",
+      "name": "IX_Customers_Country",
+      "columnsCsv": "CountryId",
+      "isUnique": false,
+      "columns": [
+        {
+          "columnId": "11046379-63c2-4da4-8167-29af09087fcc",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    },
+    {
+      "id": "b16b3749-77a7-4d81-a694-21438be198fb",
+      "name": "IX_Customers_Email",
+      "columnsCsv": "Email",
+      "isUnique": false,
+      "columns": [
+        {
+          "columnId": "ad4657cc-c6ea-4290-b37c-15c2b1d1f0f5",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

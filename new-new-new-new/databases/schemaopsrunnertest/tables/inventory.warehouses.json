@@ -1,0 +1,102 @@
+{
+  "id": "5c4a422b-0dc2-457f-9596-054b93311591",
+  "schema": "inventory",
+  "name": "Warehouses",
+  "comment": null,
+  "columns": [
+    {
+      "id": "fd2c7c60-af6a-483d-8c38-064e6a984a64",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "7368b19e-3a7d-4f66-ac25-8905c1054dbd",
+      "ordinalPosition": 2,
+      "name": "Code",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 20,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "2967a0ed-fc24-48dd-b061-d4cbcd89a810",
+      "ordinalPosition": 3,
+      "name": "Name",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 120,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "5b44d31d-5868-453f-8ce9-a52cc3e502d0",
+      "ordinalPosition": 4,
+      "name": "CountryId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "b6d3bdbd-dbd6-4007-917e-5d14083bd8a8",
+      "ordinalPosition": 5,
+      "name": "Capacity",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "73ed2bb5-5159-40b0-a390-885324fb6d27",
+      "name": "UQ__Warehous__A25C5AA7953FBE04",
+      "columnsCsv": "Code",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "7368b19e-3a7d-4f66-ac25-8905c1054dbd",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

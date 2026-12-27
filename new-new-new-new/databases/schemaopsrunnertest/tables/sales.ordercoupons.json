@@ -1,0 +1,42 @@
+{
+  "id": "9fa836c9-b8bb-4012-a1f3-ca7b144e3ecc",
+  "schema": "sales",
+  "name": "OrderCoupons",
+  "comment": null,
+  "columns": [
+    {
+      "id": "3a012434-adf4-49fb-a7d3-4cb59d113b41",
+      "ordinalPosition": 1,
+      "name": "OrderIdasdf",
+      "columnTypeId": "77777777-7777-7777-7777-777777777777",
+      "nativeType": "uniqueidentifier",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "aba01054-0ac0-4301-abe4-71fcd4a8297d",
+      "ordinalPosition": 2,
+      "name": "CouponId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

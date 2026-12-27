@@ -1,0 +1,167 @@
+{
+  "id": "602671e6-6908-443c-99af-9a62ecfad92b",
+  "schema": "blob",
+  "name": "ChangeLog",
+  "comment": null,
+  "columns": [
+    {
+      "id": "99485633-21c2-4703-9a90-94249151f8c8",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "33333333-3333-3333-3333-333333333333",
+      "nativeType": "bigint",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "687a83c7-c7e8-4a55-aab8-f7f2b5c88d34",
+      "ordinalPosition": 2,
+      "name": "TableName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 256,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "eb1708d0-1f71-4587-925b-dcd7e6ffb12d",
+      "ordinalPosition": 3,
+      "name": "RecordId",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 128,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "606b9530-2d8d-43a8-8dae-d48e3b7e099a",
+      "ordinalPosition": 4,
+      "name": "ChangeType",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 10,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "bd65cbf5-7cb0-4ba8-b05b-c2d3bdffe4bd",
+      "ordinalPosition": 5,
+      "name": "OldValues",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "1b0362bb-8992-46ef-85b6-c6ece1deccb2",
+      "ordinalPosition": 6,
+      "name": "ChangedBy",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 128,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "72ed05d1-e307-44bd-b452-fe9ccc2eb70e",
+      "ordinalPosition": 7,
+      "name": "NewValues",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "a1f29ebd-61e0-4bde-a2d2-2ec6d30d6212",
+      "ordinalPosition": 8,
+      "name": "ChangedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    },
+    {
+      "id": "9a2f6690-cfab-4b6c-a334-a24b0b0cdc25",
+      "ordinalPosition": 9,
+      "name": "zsfgdssd",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "c39bf82c-2624-4b74-a446-5dd11d079a0a",
+      "name": "IX_ChangeLog_Table",
+      "columnsCsv": "TableName, ChangedAt",
+      "isUnique": false,
+      "columns": [
+        {
+          "columnId": "687a83c7-c7e8-4a55-aab8-f7f2b5c88d34",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        },
+        {
+          "columnId": "a1f29ebd-61e0-4bde-a2d2-2ec6d30d6212",
+          "ordinal": 2,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

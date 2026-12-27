@@ -1,0 +1,117 @@
+{
+  "id": "6de7cb54-3ff3-4165-8246-590257650c4e",
+  "schema": "analytics2",
+  "name": "DailySalesSummary",
+  "comment": null,
+  "columns": [
+    {
+      "id": "0860180c-2bb6-41e1-82db-950b42bc6650",
+      "ordinalPosition": 1,
+      "name": "AvgOrderValue",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 18,
+      "scale": 2,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6e842c85-030b-4b94-aacd-c717e7e92374",
+      "ordinalPosition": 2,
+      "name": "TotalRevenue",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 18,
+      "scale": 2,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "a9492fc7-840d-46e1-9903-7c79d0cc26e2",
+      "ordinalPosition": 3,
+      "name": "SaleDate2",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "48915fd1-f243-4df7-8423-01f6a6efb4af",
+      "ordinalPosition": 4,
+      "name": "ComputedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    },
+    {
+      "id": "24f8d736-ffa1-4499-a0d4-873baf689e8f",
+      "ordinalPosition": 5,
+      "name": "TotalOrders",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "9859640e-b8fb-4760-884a-11bb52077f38",
+      "ordinalPosition": 6,
+      "name": "NewCustomers",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "e20156c9-f402-4c3c-bff8-520e209bbfba",
+      "name": "dfgsdf",
+      "columnsCsv": "TotalRevenue",
+      "isUnique": false,
+      "columns": [
+        {
+          "columnId": "6e842c85-030b-4b94-aacd-c717e7e92374",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b7b08d02-cbf1-4316-a72e-1ceeb012263a",
+  "schema": "crm",
+  "name": "CompetitorOpportunities",
+  "comment": null,
+  "columns": [
+    {
+      "id": "fef33c2b-c24e-4070-8b55-9df98ba3ecc3",
+      "ordinalPosition": 1,
+      "name": "CompetitorId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "48881511-7955-48ef-80cf-6ba6ff11cb45",
+      "ordinalPosition": 2,
+      "name": "OpportunityId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

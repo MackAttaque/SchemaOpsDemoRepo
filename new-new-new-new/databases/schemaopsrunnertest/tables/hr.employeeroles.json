@@ -1,0 +1,72 @@
+{
+  "id": "3dc0e7f1-b139-4787-8f98-ed95ea5571f3",
+  "schema": "hr",
+  "name": "EmployeeRoles",
+  "comment": null,
+  "columns": [
+    {
+      "id": "8ad408be-fb2e-4cd5-8e4f-34e46dc8e54d",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "51adb71f-bae9-4ebe-9ec1-adf9f64931b3",
+      "ordinalPosition": 2,
+      "name": "EmployeeId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "73e585a1-736f-44b6-8804-d0080b42e33a",
+      "ordinalPosition": 3,
+      "name": "RoleName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 80,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "558bc397-46f3-4c3c-8781-196c4ac50081",
+      "ordinalPosition": 4,
+      "name": "AssignedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

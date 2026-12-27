@@ -1,0 +1,57 @@
+{
+  "id": "62a753c2-6b58-415c-aa45-6e22d7b10317",
+  "schema": "project",
+  "name": "SprintTasks",
+  "comment": null,
+  "columns": [
+    {
+      "id": "2351dbfb-8846-45a2-bf26-b5ded7fbb596",
+      "ordinalPosition": 1,
+      "name": "SprintId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "fd2acb97-27af-4235-8b8a-22c23c17ae33",
+      "ordinalPosition": 2,
+      "name": "TaskId",
+      "columnTypeId": "33333333-3333-3333-3333-333333333333",
+      "nativeType": "bigint",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "75487201-6459-44b5-a5c1-fe55fcda5552",
+      "ordinalPosition": 3,
+      "name": "StoryPoints",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

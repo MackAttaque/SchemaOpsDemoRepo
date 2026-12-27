@@ -1,0 +1,221 @@
+{
+  "id": "b09f5019-9eae-4e45-8847-958a96506430",
+  "schema": "inventory",
+  "name": "Products",
+  "comment": null,
+  "columns": [
+    {
+      "id": "cc7c2cc2-c52e-44f3-b554-3ee8a69b4ec9",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "77777777-7777-7777-7777-777777777777",
+      "nativeType": "uniqueidentifier",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": "(newsequentialid())",
+      "comment": null
+    },
+    {
+      "id": "009d98c1-ecd4-42c7-b34d-9a048a7b7c92",
+      "ordinalPosition": 2,
+      "name": "SKU",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 50,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "030cdcab-a4ef-4c44-b8fd-3919dd83b5f4",
+      "ordinalPosition": 3,
+      "name": "Name",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 200,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "c7faafec-085b-4910-b5b6-15a42d5c0aa0",
+      "ordinalPosition": 4,
+      "name": "Description",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "7bba483a-1d6e-45b8-bf51-c3e24b7e33ff",
+      "ordinalPosition": 5,
+      "name": "CategoryId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "e83eaa82-6eec-40a2-a83b-4806913c844b",
+      "ordinalPosition": 6,
+      "name": "CurrencyId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "89dd2c88-86ec-4c3f-81fc-9cdfbfe69020",
+      "ordinalPosition": 7,
+      "name": "Price",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 18,
+      "scale": 2,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "4e13f88e-b137-4b6c-8153-958007371ccc",
+      "ordinalPosition": 8,
+      "name": "CostPrice",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 18,
+      "scale": 2,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "f27e5396-32a9-4cd4-894b-0d40ad817ab9",
+      "ordinalPosition": 9,
+      "name": "Weight",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 10,
+      "scale": 3,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "2cd6326e-915a-4d60-858d-3432ffe9deb1",
+      "ordinalPosition": 10,
+      "name": "IsActive",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((1))",
+      "comment": null
+    },
+    {
+      "id": "aa8700b0-77fe-4cab-a082-c933fb237101",
+      "ordinalPosition": 11,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    },
+    {
+      "id": "e6f21b2e-857d-4739-8a78-6da2b020b543",
+      "ordinalPosition": 12,
+      "name": "UpdatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "1dd4b5e9-b069-4e95-a550-4d41eb40ac95",
+      "name": "IX_Products_Category",
+      "columnsCsv": "CategoryId",
+      "isUnique": false,
+      "columns": [
+        {
+          "columnId": "7bba483a-1d6e-45b8-bf51-c3e24b7e33ff",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    },
+    {
+      "id": "db271af9-8bf7-42ab-a138-a7cea5dba68d",
+      "name": "UQ__Products__CA1ECF0D4A2B377E",
+      "columnsCsv": "SKU",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "009d98c1-ecd4-42c7-b34d-9a048a7b7c92",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

@@ -1,0 +1,123 @@
+{
+  "id": "81d94945-da10-4f32-ba42-b0cab42f69e8",
+  "schema": "hr",
+  "name": "TimeEntries",
+  "comment": null,
+  "columns": [
+    {
+      "id": "04651627-c063-4c20-b405-5ab8c19f18f3",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "33333333-3333-3333-3333-333333333333",
+      "nativeType": "bigint",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "a2493b08-a357-458c-add3-087dee9901cc",
+      "ordinalPosition": 2,
+      "name": "EmployeeId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "3c0a9f2b-351d-4d00-a99c-9e7a79234ff7",
+      "ordinalPosition": 3,
+      "name": "EntryDate",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "efa9eeb2-7e9e-4e45-9b7c-7b317b44721e",
+      "ordinalPosition": 4,
+      "name": "HoursWorked",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 4,
+      "scale": 2,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "085ee65b-5da0-45af-a203-1493b29667bc",
+      "ordinalPosition": 5,
+      "name": "ProjectCode",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 30,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "c401ec8b-d852-48fb-949e-16c14831712e",
+      "ordinalPosition": 6,
+      "name": "Notes",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 500,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "f29aa7d2-dc1a-46c0-ba1e-ac6f861d7cc5",
+      "name": "IX_TimeEntries_Employee",
+      "columnsCsv": "EmployeeId, EntryDate",
+      "isUnique": false,
+      "columns": [
+        {
+          "columnId": "a2493b08-a357-458c-add3-087dee9901cc",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        },
+        {
+          "columnId": "3c0a9f2b-351d-4d00-a99c-9e7a79234ff7",
+          "ordinal": 2,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

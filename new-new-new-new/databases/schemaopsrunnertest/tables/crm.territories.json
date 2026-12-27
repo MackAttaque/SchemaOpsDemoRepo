@@ -1,0 +1,132 @@
+{
+  "id": "c6247184-ca66-475d-b438-d1964fe5c1eb",
+  "schema": "crm",
+  "name": "Territories",
+  "comment": null,
+  "columns": [
+    {
+      "id": "8e728d9d-173f-491f-bcba-780dabe54aa6",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6c36bcaa-ea0f-43ec-95bf-51e9be30b498",
+      "ordinalPosition": 2,
+      "name": "TerritoryName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 120,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "7cb0fb45-0208-43cb-8056-dc0c982e877b",
+      "ordinalPosition": 3,
+      "name": "Region",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 60,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "d9961efd-e262-4241-a923-27c15b3d5ac1",
+      "ordinalPosition": 4,
+      "name": "Description",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 300,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "52121a9e-68c8-4690-984a-4ce1ed099231",
+      "ordinalPosition": 5,
+      "name": "OwnerId",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 128,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "e9a29e20-65cf-4338-920b-734c18ad7e48",
+      "ordinalPosition": 6,
+      "name": "IsActive",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((1))",
+      "comment": null
+    },
+    {
+      "id": "6092a0ac-e718-4605-9645-9cc611611b75",
+      "ordinalPosition": 7,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "0164ba73-2463-4b3d-a74d-6b07102e79ec",
+      "name": "UQ__Territor__F03EEF4A58BB279E",
+      "columnsCsv": "TerritoryName",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "6c36bcaa-ea0f-43ec-95bf-51e9be30b498",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

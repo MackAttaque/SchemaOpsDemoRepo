@@ -1,0 +1,162 @@
+{
+  "id": "26377215-acc6-4feb-9ef4-6d9c3d1f36f5",
+  "schema": "manufacturing",
+  "name": "Plants",
+  "comment": null,
+  "columns": [
+    {
+      "id": "72bb192b-b885-42d5-bde9-37f3e819ffab",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "9274c588-3bdd-48ba-aa87-20edf7034113",
+      "ordinalPosition": 2,
+      "name": "PlantCode",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 20,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "bfe879cb-e522-4de9-a622-ee58f294948c",
+      "ordinalPosition": 3,
+      "name": "PlantName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 200,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "0b33c4fb-410b-4e3e-837a-20a6e8fa15cf",
+      "ordinalPosition": 4,
+      "name": "Location",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 200,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "2b37fe25-0cf5-46c3-94be-c76fb9dcfe04",
+      "ordinalPosition": 5,
+      "name": "Country",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 100,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "f59e16e1-3f8c-46ee-a499-0836899d485d",
+      "ordinalPosition": 6,
+      "name": "ManagerName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 150,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "ad214dc8-725e-4793-a386-39ed933b72f1",
+      "ordinalPosition": 7,
+      "name": "Capacity",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "db4ed1ea-9e7d-4805-a4e7-39c048a69a82",
+      "ordinalPosition": 8,
+      "name": "IsActive",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((1))",
+      "comment": null
+    },
+    {
+      "id": "39669abc-3d9b-4170-b13e-d2ca4cc6c4f8",
+      "ordinalPosition": 9,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "e9d37bf4-2599-4302-bced-49a79150571b",
+      "name": "UQ__Plants__55ADBFFFE4AE1B26",
+      "columnsCsv": "PlantCode",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "9274c588-3bdd-48ba-aa87-20edf7034113",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

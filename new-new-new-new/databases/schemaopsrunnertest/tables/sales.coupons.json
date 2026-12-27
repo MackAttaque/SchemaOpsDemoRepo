@@ -1,0 +1,162 @@
+{
+  "id": "b0cb6d4e-1056-481d-aa9d-0e135a3fad11",
+  "schema": "sales",
+  "name": "Coupons",
+  "comment": null,
+  "columns": [
+    {
+      "id": "c5565418-89fe-476e-8a24-45a14aec1e19",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "c55d5fdf-7aaa-4415-b934-77ecbe4d6e59",
+      "ordinalPosition": 2,
+      "name": "Code",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 40,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "db92bb7a-59d9-4239-84e7-9405a6d35cf9",
+      "ordinalPosition": 3,
+      "name": "DiscountPct",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 5,
+      "scale": 2,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "0513b01d-e239-4147-bde0-7c2a6a841816",
+      "ordinalPosition": 4,
+      "name": "DiscountAmt",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 18,
+      "scale": 2,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "fb6cfa8b-0063-478c-9be5-94624f01be80",
+      "ordinalPosition": 5,
+      "name": "MaxUses",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "46de7641-c3c8-4692-84ba-381fe4af32da",
+      "ordinalPosition": 6,
+      "name": "TimesUsed",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "679ab1bd-b74b-44c2-bae6-2605d762cd7a",
+      "ordinalPosition": 7,
+      "name": "ValidFrom",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "7740bc7b-b846-428f-ae34-31f08a572ca0",
+      "ordinalPosition": 8,
+      "name": "ValidTo",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "8f3dde1d-c341-4a26-8260-ec68de837f8f",
+      "ordinalPosition": 9,
+      "name": "IsActive",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((1))",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "5e36b986-8ebf-4d6c-a03d-9fea2b30fb71",
+      "name": "UQ__Coupons__A25C5AA7F8D0C56F",
+      "columnsCsv": "Code",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "c55d5fdf-7aaa-4415-b934-77ecbe4d6e59",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

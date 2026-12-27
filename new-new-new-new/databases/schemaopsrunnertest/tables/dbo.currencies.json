@@ -1,0 +1,87 @@
+{
+  "id": "64b941c2-fe8f-4451-92e2-0d0df5952f30",
+  "schema": "dbo",
+  "name": "Currencies",
+  "comment": null,
+  "columns": [
+    {
+      "id": "6c9e96a9-c514-4393-90e9-f2dd238247f6",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "63e9b6fe-ae8e-4561-a7d8-ca19250ffcbe",
+      "ordinalPosition": 2,
+      "name": "Code",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 3,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "5263a4e4-7d30-4dd4-acf0-b569a9d6ca6b",
+      "ordinalPosition": 3,
+      "name": "Name",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 80,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "050d116f-8d74-49d3-809d-ed12834f0538",
+      "ordinalPosition": 4,
+      "name": "Symbol",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 5,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "4c637752-5d0a-4abc-9e23-558e48eef85e",
+      "name": "UQ__Currenci__A25C5AA7C9092651",
+      "columnsCsv": "Code",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "63e9b6fe-ae8e-4561-a7d8-ca19250ffcbe",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

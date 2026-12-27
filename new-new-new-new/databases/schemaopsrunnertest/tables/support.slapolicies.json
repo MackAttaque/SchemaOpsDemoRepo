@@ -1,0 +1,162 @@
+{
+  "id": "37132042-1b63-4bd3-a009-a72ce35c104d",
+  "schema": "support",
+  "name": "SLAPolicies",
+  "comment": null,
+  "columns": [
+    {
+      "id": "dc5953f9-d6b7-458f-9ea6-4e199aa5fbbd",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "558aef41-5e99-4ca4-955d-951b3acc52f0",
+      "ordinalPosition": 2,
+      "name": "PolicyName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 120,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "a5501b26-069e-4b86-8ca6-3ffc824b8b9f",
+      "ordinalPosition": 3,
+      "name": "Description",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 500,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "c9a11942-7d4a-4f70-873c-09a61925d8fe",
+      "ordinalPosition": 4,
+      "name": "ResponseTimeMinutes",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "be0d3101-bf86-4349-9abe-2adf65d725fe",
+      "ordinalPosition": 5,
+      "name": "ResolutionTimeHours",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "512c6cf3-cf8c-4e36-b09c-c533a5dcdac5",
+      "ordinalPosition": 6,
+      "name": "EscalationAfterHours",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "879e39aa-20ac-4a87-8248-319bea1d3f32",
+      "ordinalPosition": 7,
+      "name": "AppliesTo",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 60,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "34170e24-e184-48f9-a8f7-0e498d870660",
+      "ordinalPosition": 8,
+      "name": "IsActive",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((1))",
+      "comment": null
+    },
+    {
+      "id": "2439ab23-1281-4f3d-b728-b4739538a2e6",
+      "ordinalPosition": 9,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "9728452f-1fc5-4f91-97fc-c8436610a386",
+      "name": "UQ__SLAPolic__251851151EDD6328",
+      "columnsCsv": "PolicyName",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "558aef41-5e99-4ca4-955d-951b3acc52f0",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

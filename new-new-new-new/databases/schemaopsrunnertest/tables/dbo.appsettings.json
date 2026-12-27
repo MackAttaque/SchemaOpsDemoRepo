@@ -1,0 +1,57 @@
+{
+  "id": "c7e2c159-89ab-441c-9fc5-887eb63160a2",
+  "schema": "dbo",
+  "name": "AppSettings",
+  "comment": null,
+  "columns": [
+    {
+      "id": "e91da11e-3a3e-447b-9ca4-8b532c9eec31",
+      "ordinalPosition": 1,
+      "name": "Key",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 128,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "b52644f5-313b-401a-9b4d-37be4e97ebe2",
+      "ordinalPosition": 2,
+      "name": "Value",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "965c0c73-4892-454a-9882-21b8fcad9af5",
+      "ordinalPosition": 3,
+      "name": "UpdatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

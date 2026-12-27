@@ -1,0 +1,147 @@
+{
+  "id": "d3e55f18-b072-49f7-baad-35740dbfb253",
+  "schema": "finance",
+  "name": "FiscalYears",
+  "comment": null,
+  "columns": [
+    {
+      "id": "9c206316-76c0-4751-ba97-3a5ab2d12c7c",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "a0a26e3d-5d37-45d7-ac65-bb01956d7eac",
+      "ordinalPosition": 2,
+      "name": "YearName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 20,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "a8606870-13c7-464e-804a-7d00f0831cd2",
+      "ordinalPosition": 3,
+      "name": "StartDate",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "91b0cc6c-2b97-4db7-97cc-794d7a913b53",
+      "ordinalPosition": 4,
+      "name": "EndDate",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "eb4b77f0-f561-4674-a4df-2495f53a2a8f",
+      "ordinalPosition": 5,
+      "name": "IsClosed",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "80ae46e6-8711-47b0-ac68-3fa5147473f2",
+      "ordinalPosition": 6,
+      "name": "ClosedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "469a88a2-6fc3-4398-8c02-f81a119c07c1",
+      "ordinalPosition": 7,
+      "name": "ClosedBy",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 128,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "89e1c51c-251d-4e0d-ab8b-baeed4a8976c",
+      "ordinalPosition": 8,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "4044bf68-308a-4f20-8bf9-b968236c44e8",
+      "name": "UQ__FiscalYe__294C4DA96393EFF1",
+      "columnsCsv": "YearName",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "a0a26e3d-5d37-45d7-ac65-bb01956d7eac",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

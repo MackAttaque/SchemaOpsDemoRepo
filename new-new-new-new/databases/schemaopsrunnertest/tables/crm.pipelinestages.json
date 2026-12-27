@@ -1,0 +1,147 @@
+{
+  "id": "abcc0dd0-1f37-417e-9f76-7b04d8324f7d",
+  "schema": "crm",
+  "name": "PipelineStages",
+  "comment": null,
+  "columns": [
+    {
+      "id": "d6354e18-32c1-4b35-8cb5-5af678ccbdd9",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6e5ab24a-e67e-4bb6-b2e4-8752f10c90b2",
+      "ordinalPosition": 2,
+      "name": "StageName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 60,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "19b8b1c0-6def-405c-a47f-8f19dfe685e3",
+      "ordinalPosition": 3,
+      "name": "SortOrder",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "2dd64ab1-2050-47cc-9ec7-9ae8b5229085",
+      "ordinalPosition": 4,
+      "name": "Probability",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 5,
+      "scale": 2,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "a3598081-29f0-4687-80a6-e693338bbeaf",
+      "ordinalPosition": 5,
+      "name": "Description",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 300,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "c3d41b3d-fffc-4bca-96f1-eec3396f9959",
+      "ordinalPosition": 6,
+      "name": "IsClosedWon",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "5fc33f7f-2904-4775-a0cb-45d7b5ac7170",
+      "ordinalPosition": 7,
+      "name": "IsClosedLost",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((0))",
+      "comment": null
+    },
+    {
+      "id": "c20251c1-2010-43e9-bd05-e1bbd6dfdefd",
+      "ordinalPosition": 8,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "4ccb8c5e-b7a4-4870-8cfc-018e6c86bb22",
+      "name": "UQ__Pipeline__8FE31B3337131DEA",
+      "columnsCsv": "StageName",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "6e5ab24a-e67e-4bb6-b2e4-8752f10c90b2",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

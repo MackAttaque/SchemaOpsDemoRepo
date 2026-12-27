@@ -1,0 +1,132 @@
+{
+  "id": "a1897a8b-e6d4-49f9-9053-4c9c5513cd5c",
+  "schema": "compliance",
+  "name": "DataClassifications",
+  "comment": null,
+  "columns": [
+    {
+      "id": "f8e3e0bb-28d0-4659-98d1-12e20eccaef0",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "d62fefc1-736d-40fe-9c1b-76c52a58d725",
+      "ordinalPosition": 2,
+      "name": "ClassName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 60,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "c50901f4-b30e-4c92-b69c-5346d024ae99",
+      "ordinalPosition": 3,
+      "name": "Description",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 300,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "4bd37869-8dd0-48f0-9381-da2e2247e4a2",
+      "ordinalPosition": 4,
+      "name": "SensitivityLevel",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "ce320da2-0855-4685-80c3-fa05a64a277a",
+      "ordinalPosition": 5,
+      "name": "HandlingRequirements",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "3d59fa88-dc63-47af-bb36-40b951b18579",
+      "ordinalPosition": 6,
+      "name": "RetentionDays",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "39f326ae-4d8c-4261-8f30-e6f8cab5a4a1",
+      "ordinalPosition": 7,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "3572464e-743c-4893-82cc-8325bbaad050",
+      "name": "UQ__DataClas__F8BF561BB3BB3B74",
+      "columnsCsv": "ClassName",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "d62fefc1-736d-40fe-9c1b-76c52a58d725",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

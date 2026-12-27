@@ -1,0 +1,162 @@
+{
+  "id": "bcba7711-b782-45d9-ada0-ef074a8d201f",
+  "schema": "logistics",
+  "name": "Routes",
+  "comment": null,
+  "columns": [
+    {
+      "id": "78117817-801f-4651-bf40-35a0e01f0c19",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "4966bb01-7c5c-4e92-adce-8b287a8f1253",
+      "ordinalPosition": 2,
+      "name": "RouteName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 120,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "cdf2fd8d-b5fa-47e1-af10-52a56ec78a0c",
+      "ordinalPosition": 3,
+      "name": "RouteCode",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 20,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "7cbb6714-626b-4379-9168-5f537b57af42",
+      "ordinalPosition": 4,
+      "name": "OriginZoneId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "f5f5eafe-f89f-44c6-baea-dc211af5cacb",
+      "ordinalPosition": 5,
+      "name": "DestinationZoneId",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "ec3600b4-1f84-4fc6-8865-c4c01b12f53c",
+      "ordinalPosition": 6,
+      "name": "DistanceKm",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 10,
+      "scale": 2,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6ed7220f-409c-4812-979e-d16ffd1edb32",
+      "ordinalPosition": 7,
+      "name": "EstimatedHours",
+      "columnTypeId": "44444444-4444-4444-4444-444444444444",
+      "nativeType": "decimal",
+      "length": null,
+      "precision": 6,
+      "scale": 2,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "b2a3fb05-17ae-46bb-86ed-27432c61045a",
+      "ordinalPosition": 8,
+      "name": "IsActive",
+      "columnTypeId": "66666666-6666-6666-6666-666666666666",
+      "nativeType": "bit",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "((1))",
+      "comment": null
+    },
+    {
+      "id": "438dc43b-4c72-455c-9d47-3441a93d6a57",
+      "ordinalPosition": 9,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "10d6ffe0-1620-4c1e-9453-e81ab9140b1e",
+      "name": "UQ__Routes__FDC34585F7078BDE",
+      "columnsCsv": "RouteCode",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "cdf2fd8d-b5fa-47e1-af10-52a56ec78a0c",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

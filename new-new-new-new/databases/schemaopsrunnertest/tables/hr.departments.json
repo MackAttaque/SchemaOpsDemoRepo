@@ -1,0 +1,72 @@
+{
+  "id": "410fad3a-f5fd-4ae5-bac9-888b42f08f4e",
+  "schema": "hr",
+  "name": "Departments",
+  "comment": null,
+  "columns": [
+    {
+      "id": "e73acc82-488d-4d1e-8c16-82ad746919ae",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "6132d6fd-03b4-4c71-8f7a-504148ceb340",
+      "ordinalPosition": 2,
+      "name": "Name",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 100,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "5fcd2b3a-a3a6-49a8-8da4-24a7edfec1dc",
+      "ordinalPosition": 3,
+      "name": "CostCenter",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 20,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "54a44767-2005-4f2a-9bcd-e545e8ff5e24",
+      "name": "UQ__Departme__737584F6775DA041",
+      "columnsCsv": "Name",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "6132d6fd-03b4-4c71-8f7a-504148ceb340",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}

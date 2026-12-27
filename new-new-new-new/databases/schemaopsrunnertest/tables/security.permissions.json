@@ -1,0 +1,117 @@
+{
+  "id": "1473f9f0-e853-48e4-8bf3-7f1c568c32ea",
+  "schema": "security",
+  "name": "Permissions",
+  "comment": null,
+  "columns": [
+    {
+      "id": "38920892-e28e-4c7e-b134-9c439a962325",
+      "ordinalPosition": 1,
+      "name": "Id",
+      "columnTypeId": "22222222-2222-2222-2222-222222222222",
+      "nativeType": "int",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": true,
+      "isIdentity": true,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "65e61470-491b-46fc-83f0-9a77d671993e",
+      "ordinalPosition": 2,
+      "name": "PermissionName",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 120,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "83a6e789-f3bd-4156-b5d7-523fbaadaf5a",
+      "ordinalPosition": 3,
+      "name": "Resource",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 80,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "b94a5776-1a8a-40c5-bd96-b659d93d4eb2",
+      "ordinalPosition": 4,
+      "name": "Action",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 30,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "ee6cd849-0da3-41d0-a6b2-b3453af34f9c",
+      "ordinalPosition": 5,
+      "name": "Description",
+      "columnTypeId": "11111111-1111-1111-1111-111111111111",
+      "nativeType": "nvarchar",
+      "length": 300,
+      "precision": null,
+      "scale": null,
+      "isNullable": true,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": null,
+      "comment": null
+    },
+    {
+      "id": "3320a4a3-ed40-4e43-b298-8567cadae19a",
+      "ordinalPosition": 6,
+      "name": "CreatedAt",
+      "columnTypeId": "55555555-5555-5555-5555-555555555555",
+      "nativeType": "datetime2",
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "isNullable": false,
+      "isPrimaryKey": false,
+      "isIdentity": false,
+      "defaultExpression": "(sysutcdatetime())",
+      "comment": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": "a090c763-b4cf-4cdd-8370-69b1630392fc",
+      "name": "UQ__Permissi__0FFDA3572123FC18",
+      "columnsCsv": "PermissionName",
+      "isUnique": true,
+      "columns": [
+        {
+          "columnId": "65e61470-491b-46fc-83f0-9a77d671993e",
+          "ordinal": 1,
+          "isDescending": false,
+          "isIncluded": false
+        }
+      ]
+    }
+  ],
+  "foreignKeys": [],
+  "triggers": [],
+  "properties": []
+}
